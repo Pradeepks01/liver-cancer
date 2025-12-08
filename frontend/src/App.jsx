@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
-import { createChatbot } from '@/lib/chatbot-engine';
+import { createChatbot } from '@/lib/chatbot-engine.js';
 import { Activity, Brain, MessageSquare, BarChart3, Heart, Home, AlertCircle, CheckCircle, TrendingUp, Download, Send, Menu, Info } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
