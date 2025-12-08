@@ -1275,7 +1275,8 @@ const LiverCancerPredictionApp = () => {
             submitData.append('hbv', formData.hbv);
             submitData.append('hcv', formData.hcv);
 
-            const response = await fetch('http://localhost:8005/predict', {
+            const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8005';
+            const response = await fetch(`${API_URL}/predict`, {
                 method: 'POST',
                 body: submitData, // Browser sets Content-Type (multipart/form-data) automatically
             });

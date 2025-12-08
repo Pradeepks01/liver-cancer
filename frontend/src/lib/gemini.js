@@ -1,6 +1,7 @@
 export async function generateGeminiResponse(messages) {
     try {
-        const response = await fetch("http://localhost:8005/chat", {
+        const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8005';
+        const response = await fetch(`${API_URL}/chat`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
