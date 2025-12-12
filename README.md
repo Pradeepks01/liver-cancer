@@ -1,16 +1,5 @@
 # 🏥 HepaSense - AI-Powered Liver Cancer Risk Prediction
 
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![React](https://img.shields.io/badge/React-18.0+-61DAFB.svg)](https://reactjs.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg)](https://fastapi.tiangolo.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-> **Advanced machine learning system for early detection of liver cancer risk using clinical biomarkers and lifestyle factors.**
-
-![HepaSense Banner](https://via.placeholder.com/1200x300/2563eb/ffffff?text=HepaSense+-+AI-Powered+Liver+Cancer+Prediction)
-
----
-
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
@@ -360,18 +349,11 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/Pradeepks01)
+- Email: pradeepks7483@gmail.com
 
 ---
 
@@ -397,7 +379,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🐛 Known Issues
 
-None currently. Please report issues on [GitHub Issues](https://github.com/yourusername/hepasense/issues).
+None currently. Please report issues on [GitHub Issues](https://github.com/Pradeepks01/hepasense/issues).
 
 ---
 
